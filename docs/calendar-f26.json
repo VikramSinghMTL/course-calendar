@@ -979,8 +979,8 @@
 				},
 				{
 					"type": "project",
-					"title": "README Evidence",
-					"link": "https://game.singh.gg/docs/project/requirements/#-readme-evidence",
+					"title": "Self Assessment",
+					"link": "https://game.singh.gg/docs/project/requirements/#-self-assessment",
 					"time": "1h",
 					"due": "2026-12-16"
 				},
@@ -994,7 +994,7 @@
 				{
 					"type": "project",
 					"title": "Teammate Rating",
-					"link": "https://forms.office.com/TODO-teammate-rating",
+					"link": "https://moodle.johnabbott.qc.ca/mod/feedback/view.php?id=81792&forceview=1",
 					"due": "2026-12-16"
 				}
 			]
