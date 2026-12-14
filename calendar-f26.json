@@ -961,7 +961,7 @@
 				{
 					"type": "activity",
 					"title": "Game Jam Voting (until Dec 22)",
-					"link": "https://itch.io/jam/TODO-JAM-LINK",
+					"link": "https://itch.io/jam/jac-cs-game-jam-2026",
 					"time": "3h"
 				}
 			],
@@ -989,6 +989,13 @@
 					"title": "Finish devlog",
 					"link": "https://game.singh.gg/docs/project/requirements/#-devlog",
 					"time": "1h30m",
+					"due": "2026-12-16"
+				},
+				{
+					"type": "project",
+					"title": "Upload to game jam",
+					"link": "https://itch.io/jam/jac-cs-game-jam-2026",
+					"time": "30m",
 					"due": "2026-12-16"
 				},
 				{
